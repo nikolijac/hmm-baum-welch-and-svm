@@ -1,0 +1,66 @@
+# Python bytecode i keš
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Virtuelna okruženja
+.venv/
+venv/
+env/
+ENV/
+.conda/
+condaenv.*
+pip-wheel-metadata/
+
+# Jupyter
+.ipynb_checkpoints/
+.jupyter/
+
+# Build/Distribucija
+build/
+dist/
+*.egg-info/
+.eggs/
+
+# Logovi i keš
+*.log
+.cache/
+.mypy_cache/
+.pytest_cache/
+.pyre/
+.pytype/
+.coverage
+htmlcov/
+coverage.xml
+
+# Notebooks artefakti
+*.nbconvert.ipynb
+
+# Modeli i artefakti
+artifacts/
+*.joblib
+*.pkl
+
+# Podaci (ako se koriste lokalni fajlovi)
+data/
+datasets/
+
+# IDE/Editor
+.vscode/
+.idea/
+*.code-workspace
+
+# OS-specifično
+.DS_Store
+Thumbs.db
+ehthumbs.db
+desktop.ini
+
+# Privremeni fajlovi
+*.swp
+*.swo
+~$*
+
+# Projektno-specifični fajlovi
+133RN_Nikolija_Cuckić_seminarski_GDBT.pdf
+133RN_Nikolija_Cuckić.zip
